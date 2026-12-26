@@ -1,0 +1,15 @@
+{
+  "station_id": "IAGIOI10",
+  "updated_at": "2026-12-26T12:07:21.968454+00:00",
+  "temperature": 10.1,
+  "humidity": 88.0,
+  "dew_point": 8.2,
+  "wind_speed": 1.9,
+  "wind_gust": 2.1,
+  "wind_direction": 171,
+  "pressure": 1012.53,
+  "rain": 1.27,
+  "rain_rate": 1.27,
+  "solar_radiation": 69.5,
+  "uv": 0.0
+}
