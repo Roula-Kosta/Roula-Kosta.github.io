@@ -939,8 +939,8 @@ footer {
     </a>
 
     <ul>
-        <li><a href="#forecast">AIFS Forecast</a></li>
         <li><a href="#station">Weather Station</a></li>
+        <li><a href="#forecast">AIFS Forecast</a></li>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -974,6 +974,72 @@ footer {
         </div>
     </div>
 </section>
+
+<!-- PERSONAL WEATHER STATION -->
+
+<section class="station-section" id="station">
+<div class="section-inner">
+
+    <div class="section-heading">
+        <span class="aifs-label">PERSONAL OBSERVATIONS</span>
+        <h2>Personal Weather Station</h2>
+        <p>
+            Live weather observations from my personal meteorological station.
+        </p>
+    </div>
+
+    <div class="station-panel">
+        <div class="station-header">
+            <div>
+                <h3>Current Weather Conditions</h3>
+                <p>Outdoor observations</p>
+            </div>
+            <span class="station-status" id="stationStatus">LIVE WEATHER STATION</span>
+        </div>
+
+        <div class="station-grid">
+            <div class="station-value">
+                <span>Temperature</span>
+                <strong id="stationTemp">-- °C</strong>
+            </div>
+            <div class="station-value">
+                <span>Relative Humidity</span>
+                <strong id="stationHumidity">--%</strong>
+            </div>
+            <div class="station-value">
+                <span>Atmospheric Pressure</span>
+                <strong id="stationPressure">-- hPa</strong>
+            </div>
+            <div class="station-value">
+                <span>Wind Speed</span>
+                <strong id="stationWind">-- m/s</strong>
+            </div>
+            <div class="station-value">
+                <span>Wind Direction</span>
+                <strong id="stationDirection">--°</strong>
+            </div>
+            <div class="station-value">
+                <span>Rainfall (daily)</span>
+                <strong id="stationRain">-- mm</strong>
+            </div>
+            <div class="station-value">
+                <span>Dew Point</span>
+                <strong id="stationDewPoint">-- °C</strong>
+            </div>
+            <div class="station-value">
+                <span>Solar Radiation</span>
+                <strong id="stationSolar">-- W/m²</strong>
+            </div>
+        </div>
+
+        <p class="station-update">
+            Last update: waiting for data…
+        </p>
+    </div>
+
+</div>
+</section>
+
 
 <!-- AIFS FORECAST PROJECT -->
 
@@ -1174,71 +1240,6 @@ footer {
             </p>
         </div>
 
-    </div>
-
-</div>
-</section>
-
-<!-- PERSONAL WEATHER STATION -->
-
-<section class="station-section" id="station">
-<div class="section-inner">
-
-    <div class="section-heading">
-        <span class="aifs-label">PERSONAL OBSERVATIONS</span>
-        <h2>Personal Weather Station</h2>
-        <p>
-            Live weather observations from my personal meteorological station.
-        </p>
-    </div>
-
-    <div class="station-panel">
-        <div class="station-header">
-            <div>
-                <h3>Current Weather Conditions</h3>
-                <p>Outdoor observations</p>
-            </div>
-            <span class="station-status" id="stationStatus">LIVE WEATHER STATION</span>
-        </div>
-
-        <div class="station-grid">
-            <div class="station-value">
-                <span>Temperature</span>
-                <strong id="stationTemp">-- °C</strong>
-            </div>
-            <div class="station-value">
-                <span>Relative Humidity</span>
-                <strong id="stationHumidity">--%</strong>
-            </div>
-            <div class="station-value">
-                <span>Atmospheric Pressure</span>
-                <strong id="stationPressure">-- hPa</strong>
-            </div>
-            <div class="station-value">
-                <span>Wind Speed</span>
-                <strong id="stationWind">-- m/s</strong>
-            </div>
-            <div class="station-value">
-                <span>Wind Direction</span>
-                <strong id="stationDirection">--°</strong>
-            </div>
-            <div class="station-value">
-                <span>Rainfall (daily)</span>
-                <strong id="stationRain">-- mm</strong>
-            </div>
-            <div class="station-value">
-                <span>Dew Point</span>
-                <strong id="stationDewPoint">-- °C</strong>
-            </div>
-            <div class="station-value">
-                <span>Solar Radiation</span>
-                <strong id="stationSolar">-- W/m²</strong>
-            </div>
-        </div>
-
-        <p class="station-update">
-            Last update: waiting for data…
-        </p>
     </div>
 
 </div>
@@ -1816,4 +1817,3 @@ setInterval(updateWeatherStation, 5 * 60 * 1000);
 
 </body>
 </html>
-
